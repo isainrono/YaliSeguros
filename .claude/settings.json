@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/isainrodrigueznorena/.claude/plugins/**)",
+      "Read(//Users/isainrodrigueznorena/.claude/**)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"test\" --domain style -n 1)",
+      "Bash(file /Users/isainrodrigueznorena/Isain/YaliSeguros/yali*)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"professional insurance broker financial services trust\" --domain style --stack react -n 3)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"professional financial services insurance trust elegant\" --domain color --stack react -n 3)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"professional services corporate serif clean\" --domain typography --stack react -n 2)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"insurance broker landing page conversion trust\" --domain landing --stack react -n 2)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"professional insurance financial services trust\" --domain style -n 3)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"financial services insurance trust navy gold\" --domain color -n 3)",
+      "Bash(python3 /Users/isainrodrigueznorena/.claude/skills/uiux-pro/src/ui-ux-pro-max/scripts/search.py \"professional serif corporate elegant\" --domain typography -n 2)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(kill %1)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)"
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #002045;
+    --primary-light: #1a365d;
+    --primary-dark: #001530;
+    --gold: #775a19;
+    --gold-light: #B45309;
+    --gold-medium: #fed488;
+    --gold-pale: #fef3c7;
+    --surface: #f8fafc;
+    --surface-alt: #f1f5f9;
+    --white: #ffffff;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-light: #94a3b8;
+    --border: #e2e8f0;
+    --success: #059669;
+    --error: #dc2626;
+    --shadow-card: 0 4px 20px rgba(0, 32, 69, 0.07);
+    --shadow-lg: 0 10px 40px rgba(0, 32, 69, 0.12);
+    --shadow-ambient: 0 15px 35px -5px rgba(0, 32, 69, 0.06);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Work Sans', system-ui, sans-serif;
+    color: var(--text);
+    background-color: var(--surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Noto Serif', Georgia, serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-8 py-4 rounded-lg font-semibold font-sans transition-all duration-200 hover:bg-primary-light active:scale-95 shadow-card;
+  }
+
+  .btn-secondary {
+    @apply bg-gold text-white px-8 py-4 rounded-lg font-semibold font-sans transition-all duration-200 hover:bg-gold-light active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-white text-white px-8 py-4 rounded-lg font-semibold font-sans transition-all duration-200 hover:bg-white hover:text-primary active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply text-primary border-2 border-primary px-6 py-3 rounded-lg font-semibold font-sans transition-all duration-200 hover:bg-primary hover:text-white active:scale-95;
+  }
+
+  .card {
+    @apply bg-white rounded-xl p-8 shadow-ambient border border-slate-50 transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply card hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  .section-badge {
+    @apply inline-block px-4 py-1.5 bg-gold/10 text-gold-light rounded-full text-xs font-bold tracking-widest border border-gold/20 mb-4;
+  }
+
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl text-primary font-semibold leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-text-muted text-lg mt-4 max-w-2xl;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border border-border bg-white text-text font-sans text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary placeholder:text-text-light;
+  }
+
+  .nav-link {
+    @apply text-slate-600 hover:text-primary font-medium transition-colors duration-200 relative;
+  }
+
+  .nav-link-active {
+    @apply text-primary font-semibold;
+  }
+
+  .status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  .status-active {
+    @apply status-badge bg-green-100 text-green-800;
+  }
+
+  .status-pending {
+    @apply status-badge bg-yellow-100 text-yellow-800;
+  }
+
+  .status-closed {
+    @apply status-badge bg-slate-100 text-slate-600;
+  }
+
+  .status-progress {
+    @apply status-badge bg-blue-100 text-blue-800;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-primary {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(
+      to right,
+      rgba(0, 32, 69, 0.92) 0%,
+      rgba(0, 32, 69, 0.75) 50%,
+      rgba(0, 32, 69, 0.20) 100%
+    );
+  }
+
+  .gradient-gold {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  }
+}
+
+/* Smooth scrolling offset for fixed navbar */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface-alt);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary-light);
+  border-radius: 3px;
+}
+
+/* FAQ accordion animation */
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.faq-content.open {
+  max-height: 500px;
+}
