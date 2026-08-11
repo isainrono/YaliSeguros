@@ -3,24 +3,24 @@
     "home": "Inicio",
     "services": "Servicios",
     "about": "Sobre Mí",
-    "insurers": "Aseguradoras",
+    "insurers": "Colaboraciones",
     "contact": "Contacto",
     "portal": "Portal Cliente"
   },
   "hero": {
-    "badge": "CORREDURÍA INDEPENDIENTE · +10 AÑOS DE EXPERIENCIA",
+    "badge": "ASESORA DE SEGUROS · +10 AÑOS DE EXPERIENCIA",
     "title": "Más que un seguro, somos tu Escudo Humano en un mercado de contratos fríos",
     "subtitle": "Protección experta y gestión humana de siniestros para familias y PYMES. Traduzco la letra pequeña en paz mental.",
     "cta_primary": "Solicitar Auditoría Gratuita",
     "cta_secondary": "Conocer más"
   },
   "trust_bar": {
-    "title": "TRABAJAMOS CON LOS MEJORES"
+    "title": "COLABORACIÓN DISPONIBLE ACTUALMENTE"
   },
   "stats": {
     "years": "Años de experiencia",
     "families": "Familias protegidas",
-    "companies": "Aseguradoras",
+    "companies": "Colaboración actual",
     "satisfaction": "Satisfacción cliente"
   },
   "problems": {
@@ -36,7 +36,7 @@
   },
   "about": {
     "badge": "SOBRE MÍ",
-    "title": "Independencia que se traduce en ahorro",
+    "title": "Experiencia que se traduce en tranquilidad",
     "subtitle": "No trabajo para la aseguradora, trabajo para ti. Con más de 10 años de experiencia y más de 1.000 familias protegidas, mi objetivo es que pagues lo justo por la cobertura real que necesitas.",
     "check1": "Auditoría personalizada sin compromiso.",
     "check2": "Defensa activa en caso de siniestro complejo.",
@@ -45,7 +45,7 @@
     "cta": "Conocer mi enfoque",
     "stat_families": "Familias Protegidas",
     "stat_years": "Años de Experiencia",
-    "stat_companies": "Aseguradoras"
+    "stat_companies": "Colaboración actual"
   },
   "services": {
     "badge": "SERVICIOS",
@@ -63,9 +63,9 @@
     "details": "Ver detalles"
   },
   "insurers": {
-    "badge": "NUESTRAS ASEGURADORAS",
-    "title": "Trabajamos con las mejores compañías",
-    "subtitle": "Nuestra independencia nos permite comparar y negociar con más de 15 aseguradoras líderes para encontrar siempre la mejor opción para ti."
+    "badge": "COLABORACIÓN ACTUAL",
+    "title": "Actualmente trabajo con Mapfre",
+    "subtitle": "Puedo orientarte sobre las soluciones disponibles de Mapfre y estoy trabajando para incorporar el acceso a más compañías. Siempre te explicaré con claridad las opciones disponibles en cada momento."
   },
   "process": {
     "badge": "NUESTRO PROCESO",
@@ -76,7 +76,7 @@
     "step1_desc": "Análisis profundo de tus necesidades actuales y riesgos potenciales sin ningún compromiso.",
     "step2_num": "02",
     "step2_title": "Comparativa",
-    "step2_desc": "Buscamos entre más de 15 compañías líderes para encontrar la mejor relación calidad-precio.",
+    "step2_desc": "Reviso las soluciones de Mapfre disponibles para tu caso y, a medida que amplíe colaboraciones, incorporaré nuevas opciones.",
     "step3_num": "03",
     "step3_title": "Contratación",
     "step3_desc": "Gestión de todo el papeleo administrativo para que no pierdas ni un minuto de tu tiempo.",
@@ -90,24 +90,24 @@
     "subtitle": "La confianza de más de 1.000 familias y empresas nos avala.",
     "t1_name": "Carlos Martínez",
     "t1_role": "Empresario, Madrid",
-    "t1_text": "Gracias a Yali conseguimos un seguro de responsabilidad civil un 30% más barato. Y cuando tuvimos un siniestro, gestionó todo ella sola sin que yo tuviera que mover un dedo.",
+    "t1_text": "Gracias a AsesoriaNM conseguimos un seguro de responsabilidad civil un 30% más barato. Y cuando tuvimos un siniestro, gestionó todo ella sola sin que yo tuviera que mover un dedo.",
     "t2_name": "Ana Rodríguez",
     "t2_role": "Familia con 3 hijos, Barcelona",
-    "t2_text": "Llevaba años pagando un seguro de salud que no cubría lo que pensaba. Yali revisó mi póliza y ahora tengo mejor cobertura por menos dinero. Ojalá lo hubiera hecho antes.",
+    "t2_text": "Llevaba años pagando un seguro de salud que no cubría lo que pensaba. AsesoriaNM revisó mi póliza y ahora tengo mejor cobertura por menos dinero. Ojalá lo hubiera hecho antes.",
     "t3_name": "Javier López",
     "t3_role": "Autónomo, Valencia",
-    "t3_text": "Tuve un accidente y la aseguradora quería pagarme mucho menos de lo que correspondía. Yali peleó mi caso y conseguí el 100% de la indemnización. Su asesoramiento no tiene precio."
+    "t3_text": "Tuve un accidente y la aseguradora quería pagarme mucho menos de lo que correspondía. AsesoriaNM peleó mi caso y conseguí el 100% de la indemnización. Su asesoramiento no tiene precio."
   },
   "faq": {
     "title": "Preguntas Frecuentes",
-    "q1": "¿Cuesta más caro contratar a través de Yali?",
-    "a1": "No, el costo es igual o menor gracias a nuestros convenios exclusivos. A nosotros nos paga la compañía aseguradora mediante una comisión, tú solo ganas un consultor experto que defienda tus intereses sin coste adicional.",
+    "q1": "¿Qué hace AsesoriaNM por mí?",
+    "a1": "Te ayudo a entender tus necesidades, revisar las opciones disponibles y resolver dudas antes y durante la vida de tu seguro. Las condiciones y el coste dependen de la compañía y la póliza elegidas.",
     "q2": "¿Qué pasa si tengo un siniestro?",
     "a2": "Me llamas a mí directamente. No tendrás que pelear con centralitas impersonales. Yo peleo tu caso personalmente ante la aseguradora para que recibas hasta el último euro que te corresponde.",
     "q3": "¿Puedo trasladar mis seguros actuales?",
     "a3": "Sí, puedes trasladar la gestión de tus seguros en cualquier momento, incluso si están en vigor. Realizaré una auditoría gratuita para ver si tienes las mejores condiciones posibles.",
-    "q4": "¿Con cuántas aseguradoras trabajas?",
-    "a4": "Trabajo con más de 15 compañías aseguradoras líderes en el mercado español, lo que me permite comparar y negociar las mejores condiciones para cada perfil de cliente.",
+    "q4": "¿Con qué aseguradoras trabajas actualmente?",
+    "a4": "Actualmente trabajo con Mapfre. Estoy avanzando para tener acceso a otras compañías y ampliar las alternativas que puedo ofrecerte. Te informaré siempre con transparencia de las opciones realmente disponibles.",
     "q5": "¿Atiendes a particulares y a empresas?",
     "a5": "Sí. Gestiono seguros para familias y particulares, así como para autónomos y empresas de todo tamaño, con soluciones personalizadas para cada caso."
   },
@@ -141,15 +141,15 @@
     "button": "Solicitar mi Auditoría Gratuita"
   },
   "footer": {
-    "description": "Correduría de seguros independiente. Protegiendo lo que más importa con transparencia, profesionalismo y atención personalizada.",
+    "description": "Asesoramiento experto en seguros para ayudarte a proteger lo que más importa con claridad y atención personalizada.",
     "legal_title": "Legal",
     "privacy": "Política de Privacidad",
     "legal_notice": "Aviso Legal",
     "cookies": "Política de Cookies",
     "links_title": "Navegación",
     "contact_title": "Contacto",
-    "copyright": "© {{year}} Yali Seguros. Todos los derechos reservados.",
-    "authorized": "Correduría Autorizada DGSyFP"
+    "copyright": "© {{year}} AsesoriaNM. Todos los derechos reservados.",
+    "authorized": "Asesoramiento cercano y personalizado"
   },
   "portal": {
     "login_title": "Portal del Cliente",

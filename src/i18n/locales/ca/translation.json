@@ -3,24 +3,24 @@
     "home": "Inici",
     "services": "Serveis",
     "about": "Sobre mi",
-    "insurers": "Asseguradores",
+    "insurers": "Col·laboracions",
     "contact": "Contacte",
     "portal": "Portal del Client"
   },
   "hero": {
-    "badge": "CORREDORIA INDEPENDENT · +10 ANYS D'EXPERIÈNCIA",
+    "badge": "ASSESSORA D'ASSEGURANCES · +10 ANYS D'EXPERIÈNCIA",
     "title": "Més que una assegurança, som el teu Escut Humà en un mercat de contractes freds",
     "subtitle": "Protecció experta i gestió humana de sinistres per a famílies i PIMES. Tradueixo la lletra petita en tranquil·litat mental.",
     "cta_primary": "Sol·licitar Auditoria Gratuïta",
     "cta_secondary": "Saber-ne més"
   },
   "trust_bar": {
-    "title": "TREBALLEM AMB ELS MILLORS"
+    "title": "COL·LABORACIÓ DISPONIBLE ACTUALMENT"
   },
   "stats": {
     "years": "Anys d'experiència",
     "families": "Famílies protegides",
-    "companies": "Asseguradores",
+    "companies": "Col·laboració actual",
     "satisfaction": "Satisfacció del client"
   },
   "problems": {
@@ -36,7 +36,7 @@
   },
   "about": {
     "badge": "SOBRE MI",
-    "title": "Independència que es tradueix en estalvi",
+    "title": "Experiència que es tradueix en tranquil·litat",
     "subtitle": "No treballo per a l'asseguradora, treballo per a tu. Amb més de 10 anys d'experiència i més de 1.000 famílies protegides, el meu objectiu és que paguis el just per la cobertura real que necessites.",
     "check1": "Auditoria personalitzada sense compromís.",
     "check2": "Defensa activa en cas de sinistre complex.",
@@ -45,7 +45,7 @@
     "cta": "Conèixer el meu enfocament",
     "stat_families": "Famílies Protegides",
     "stat_years": "Anys d'Experiència",
-    "stat_companies": "Asseguradores"
+    "stat_companies": "Col·laboració actual"
   },
   "services": {
     "badge": "SERVEIS",
@@ -63,9 +63,9 @@
     "details": "Veure detalls"
   },
   "insurers": {
-    "badge": "LES NOSTRES ASSEGURADORES",
-    "title": "Treballem amb les millors companyies",
-    "subtitle": "La nostra independència ens permet comparar i negociar amb més de 15 asseguradores lideres per trobar sempre la millor opció per a tu."
+    "badge": "COL·LABORACIÓ ACTUAL",
+    "title": "Actualment treballo amb Mapfre",
+    "subtitle": "Puc orientar-te sobre les solucions disponibles de Mapfre i estic treballant per incorporar l'accés a més companyies. Sempre t'explicaré amb claredat les opcions disponibles en cada moment."
   },
   "process": {
     "badge": "EL NOSTRE PROCÉS",
@@ -76,7 +76,7 @@
     "step1_desc": "Anàlisi profunda de les teves necessitats actuals i riscos potencials sense cap compromís.",
     "step2_num": "02",
     "step2_title": "Comparativa",
-    "step2_desc": "Busquem entre més de 15 companyies lideres per trobar la millor relació qualitat-preu.",
+    "step2_desc": "Reviso les solucions de Mapfre disponibles per al teu cas i, a mesura que ampliï col·laboracions, incorporaré noves opcions.",
     "step3_num": "03",
     "step3_title": "Contractació",
     "step3_desc": "Gestió de tots els tràmits administratius perquè no perdis ni un minut del teu temps.",
@@ -90,24 +90,24 @@
     "subtitle": "La confiança de més de 1.000 famílies i empreses ens avala.",
     "t1_name": "Carlos Martínez",
     "t1_role": "Empresari, Madrid",
-    "t1_text": "Gràcies a la Yali vam aconseguir una assegurança de responsabilitat civil un 30% més barata. I quan vam tenir un sinistre, ho va gestionar tot ella sola sense que jo hagués de moure un dit.",
+    "t1_text": "Gràcies a AsesoriaNM vam aconseguir una assegurança de responsabilitat civil un 30% més barata. I quan vam tenir un sinistre, ho va gestionar tot ella sola sense que jo hagués de moure un dit.",
     "t2_name": "Ana Rodríguez",
     "t2_role": "Família amb 3 fills, Barcelona",
-    "t2_text": "Feia anys que pagava una assegurança de salut que no cobria el que pensava. La Yali va revisar la meva pòlissa i ara tinc millor cobertura per menys diners. Ojalà ho hagués fet abans.",
+    "t2_text": "Feia anys que pagava una assegurança de salut que no cobria el que pensava. AsesoriaNM va revisar la meva pòlissa i ara tinc millor cobertura per menys diners. Ojalà ho hagués fet abans.",
     "t3_name": "Javier López",
     "t3_role": "Autònom, València",
-    "t3_text": "Vaig tenir un accident i l'asseguradora em volia pagar molt menys del que em corresponia. La Yali va lluitar el meu cas i vaig aconseguir el 100% de la indemnització. El seu assessorament no té preu."
+    "t3_text": "Vaig tenir un accident i l'asseguradora em volia pagar molt menys del que em corresponia. AsesoriaNM va lluitar el meu cas i vaig aconseguir el 100% de la indemnització. El seu assessorament no té preu."
   },
   "faq": {
     "title": "Preguntes Freqüents",
-    "q1": "Costa més car contractar a través de la Yali?",
-    "a1": "No, el cost és igual o menor gràcies als nostres convenis exclusius. La companyia asseguradora ens paga mitjançant una comissió, tu només guanyes un consultor expert que defensi els teus interessos sense cap cost addicional.",
+    "q1": "Què pot fer AsesoriaNM per mi?",
+    "a1": "T'ajudo a entendre les teves necessitats, revisar les opcions disponibles i resoldre dubtes abans i durant la vida de la teva assegurança. Les condicions i el cost depenen de la companyia i la pòlissa escollides.",
     "q2": "Què passa si tinc un sinistre?",
     "a2": "Em truques a mi directament. No hauràs de lluitar amb centraletes impersonals. Jo lluito el teu cas personalment davant l'asseguradora perquè rebis fins a l'últim euro que et correspon.",
     "q3": "Puc traslladar les meves assegurances actuals?",
     "a3": "Sí, pots traslladar la gestió de les teves assegurances en qualsevol moment, fins i tot si estan en vigor. Faré una auditoria gratuïta per veure si tens les millors condicions possibles.",
-    "q4": "Amb quantes asseguradores treballes?",
-    "a4": "Treballo amb més de 15 companyies asseguradores lideres al mercat espanyol, la qual cosa em permet comparar i negociar les millors condicions per a cada perfil de client.",
+    "q4": "Amb quines asseguradores treballes actualment?",
+    "a4": "Actualment treballo amb Mapfre. Estic avançant per tenir accés a altres companyies i ampliar les alternatives que et puc oferir. Sempre t'informaré amb transparència de les opcions realment disponibles.",
     "q5": "Atens tant particulars com empreses?",
     "a5": "Sí. Gestiono assegurances per a famílies i particulars, així com per a autònoms i empreses de tota mida, amb solucions personalitzades per a cada cas."
   },
@@ -141,15 +141,15 @@
     "button": "Sol·licitar la meva Auditoria Gratuïta"
   },
   "footer": {
-    "description": "Corredoria d'assegurances independent. Protegint el que més importa amb transparència, professionalisme i atenció personalitzada.",
+    "description": "Assessorament expert en assegurances per ajudar-te a protegir el que més importa amb claredat i atenció personalitzada.",
     "legal_title": "Legal",
     "privacy": "Política de Privacitat",
     "legal_notice": "Avís Legal",
     "cookies": "Política de Cookies",
     "links_title": "Navegació",
     "contact_title": "Contacte",
-    "copyright": "© {{year}} Yali Seguros. Tots els drets reservats.",
-    "authorized": "Corredoria Autoritzada DGSyFP"
+    "copyright": "© {{year}} AsesoriaNM. Tots els drets reservats.",
+    "authorized": "Assessorament proper i personalitzat"
   },
   "portal": {
     "login_title": "Portal del Client",

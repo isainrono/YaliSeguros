@@ -5,10 +5,7 @@ import Hero from '../components/Hero'
 import ServiceCard from '../components/ServiceCard'
 import ContactForm from '../components/ContactForm'
 
-const insurers = [
-  'AXA', 'Allianz', 'Mapfre', 'Zurich', 'Chubb', 'Generali',
-  'Sanitas', 'Mutua Madrileña', 'DKV', 'Adeslas',
-]
+const insurers = ['MAPFRE']
 
 const problemCards = [
   {
@@ -134,7 +131,7 @@ export default function Home() {
               {[
                 { value: '+10', key: 'stat_years' },
                 { value: '+1.000', key: 'stat_families' },
-                { value: '+15', key: 'stat_companies' },
+                { value: 'MAPFRE', key: 'stat_companies' },
               ].map((s) => (
                 <div
                   key={s.key}
@@ -216,11 +213,11 @@ export default function Home() {
             <h2 className="section-title">{t('insurers.title')}</h2>
             <p className="section-subtitle mx-auto">{t('insurers.subtitle')}</p>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+          <div className="flex justify-center">
             {insurers.map((name) => (
               <div
                 key={name}
-                className="bg-surface rounded-xl p-5 text-center border border-slate-100 hover:border-primary/20 hover:shadow-card transition-all group"
+                className="w-full max-w-sm bg-surface rounded-xl p-8 text-center border border-slate-100 hover:border-primary/20 hover:shadow-card transition-all group"
               >
                 <span className="font-black text-lg text-slate-400 group-hover:text-primary-light transition-colors">
                   {name}
@@ -305,7 +302,7 @@ export default function Home() {
               <div className="space-y-5">
                 {[
                   { icon: '📞', key: 'info_phone', val: '+34 900 000 000' },
-                  { icon: '✉️', key: 'info_email', val: 'hola@yaliseguros.com' },
+                  { icon: '✉️', key: 'info_email', val: 'hola@asesorianm.com' },
                   { icon: '🕐', key: 'info_hours', val: t('contact.info_hours_val') },
                 ].map((item) => (
                   <div key={item.key} className="flex items-center gap-4">

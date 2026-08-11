@@ -6,7 +6,7 @@ export const fakeApi = {
   async login(email, password) {
     await delay(800)
     if (email && password) {
-      return { success: true, user: currentUser, token: 'mock-jwt-token-yali-2024' }
+      return { success: true, user: currentUser, token: 'mock-jwt-token-asesorianm-2024' }
     }
     return { success: false, error: 'Credenciales incorrectas' }
   },

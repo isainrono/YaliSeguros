@@ -84,7 +84,7 @@ export default function Services() {
                     <p className="text-text-muted text-sm italic">
                       "Cada cliente necesita una solución única. Por eso analizo cada caso de forma personalizada antes de recomendar ninguna póliza."
                     </p>
-                    <p className="mt-4 font-semibold text-primary text-sm">— Yali, Corredora de Seguros</p>
+                    <p className="mt-4 font-semibold text-primary text-sm">— AsesoriaNM, Asesora de Seguros</p>
                   </div>
                 </div>
               </div>

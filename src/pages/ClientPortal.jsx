@@ -35,7 +35,7 @@ function NewRequest({ user }) {
       <div className="text-center py-16">
         <div className="text-6xl mb-4">✅</div>
         <h3 className="font-serif text-2xl text-primary mb-2">{t('portal.new_request_title')}</h3>
-        <p className="text-text-muted">Tu solicitud ha sido enviada. Yali se pondrá en contacto contigo en menos de 24h.</p>
+        <p className="text-text-muted">Tu solicitud ha sido enviada. AsesoriaNM se pondrá en contacto contigo en menos de 24h.</p>
         <button onClick={() => setSent(false)} className="btn-ghost mt-6 inline-block">Nueva solicitud</button>
       </div>
     )
@@ -126,7 +126,7 @@ function Profile({ user }) {
         ))}
       </div>
       <p className="text-xs text-text-light text-center">
-        Para modificar tus datos, contacta directamente con Yali.
+        Para modificar tus datos, contacta directamente con AsesoriaNM.
       </p>
     </div>
   )

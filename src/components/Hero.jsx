@@ -1,11 +1,11 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import yaliImg from '../assets/yali.png'
+import advisorImg from '../assets/asesora.jpeg'
 
 const stats = [
   { value: '+10', key: 'years' },
   { value: '+1.000', key: 'families' },
-  { value: '+15', key: 'companies' },
+  { value: 'MAPFRE', key: 'companies' },
 ]
 
 export default function Hero() {
@@ -13,12 +13,12 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden bg-primary">
-      {/* Background image — Yali portrait on the right */}
+      {/* Background image — advisor portrait on the right */}
       <div className="absolute inset-0 z-0">
         <div
           className="absolute right-0 top-0 h-full w-full md:w-3/5 lg:w-1/2"
           style={{
-            backgroundImage: `url(${yaliImg})`,
+            backgroundImage: `url(${advisorImg})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center top',
           }}
@@ -29,7 +29,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full py-32 lg:py-0">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full pt-44 pb-32 lg:pt-36 lg:pb-20">
         <div className="max-w-2xl">
           {/* Badge */}
           <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-gold/20 text-gold-medium rounded-full text-xs font-bold tracking-widest border border-gold/30 mb-6">

@@ -4,14 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Yali Seguros is a single-page static HTML landing site for an independent insurance consultancy targeting high-net-worth families and SMEs in the Spanish market.
+AsesoriaNM is a React/Vite website for an experienced insurance advisor who helps families, individuals, self-employed professionals, and businesses understand and compare insurance options. It is not presented as an independent brokerage. Read the repository-root `AGENTS.md` first; it is the authoritative project guide.
 
 ## Stack
 
-- **Single file**: `indexy.html` — no build step, no bundler, no package manager.
-- **Tailwind CSS**: loaded via CDN (`cdn.tailwindcss.com`). Config is inline in a `<script id="tailwind-config">` block.
+- **Main application**: React 18 and Vite, under `src/`.
+- **Tailwind CSS**: built through PostCSS using `tailwind.config.js`.
 - **Fonts**: Google Fonts (Noto Serif, Work Sans) and Material Symbols Outlined via CDN.
-- No JavaScript logic beyond Tailwind config; the page is purely presentational.
+- `indexy.html` is a legacy static mockup, not the main application source.
 
 ## Design System
 
@@ -27,4 +27,4 @@ Font scale tokens: `font-headline-xl`, `font-headline-lg`, `font-headline-md`, `
 
 ## Running Locally
 
-Open `indexy.html` directly in a browser — no server required.
+Run `npm install` and `npm run dev`. Use `npm run build` to verify changes.

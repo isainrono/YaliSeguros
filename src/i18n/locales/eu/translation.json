@@ -3,24 +3,24 @@
     "home": "Hasiera",
     "services": "Zerbitzuak",
     "about": "Niri buruz",
-    "insurers": "Aseguradoras",
+    "insurers": "Lankidetzak",
     "contact": "Kontaktua",
     "portal": "Bezero Ataria"
   },
   "hero": {
-    "badge": "ASEGURATZAILE INDEPENDENTEA · +10 URTE ESPERIENTZIA",
+    "badge": "ASEGURU-AHOLKULARIA · +10 URTEKO ESPERIENTZIA",
     "title": "Asegurua baino gehiago, zure Giza Ezkutua gara kontratu hotz baten merkatuan",
     "subtitle": "Babes aditua eta sinistroetarako kudeaketa humanoa familientzat eta ETEentzat. Letra txikia bake mentalean itzultzen dut.",
     "cta_primary": "Doako Ikuskaritza Eskatu",
     "cta_secondary": "Gehiago jakin"
   },
   "trust_bar": {
-    "title": "ONENEKIN LAN EGITEN DUGU"
+    "title": "GAUR EGUN ESKURAGARRI DAGOEN LANKIDETZA"
   },
   "stats": {
     "years": "Esperientzia urteak",
     "families": "Babestutako familiak",
-    "companies": "Aseguradoras",
+    "companies": "Egungo lankidetza",
     "satisfaction": "Bezero gogobetetasuna"
   },
   "problems": {
@@ -36,7 +36,7 @@
   },
   "about": {
     "badge": "NIRI BURUZ",
-    "title": "Aurrezki bihurtzen den independentzia",
+    "title": "Lasaitasuna ematen duen esperientzia",
     "subtitle": "Ez dut aseguradoarentzat lan egiten, zuretzat egiten dut. 10 urte baino gehiagoko esperientziarekin eta 1.000 familia baino gehiago babestuta, nire helburua da behar duzun benetako estalduragatik prezio egokia ordaintzea.",
     "check1": "Konpromiso gabe pertsonalizatutako ikuskaritza.",
     "check2": "Sinistro konplexuetan defentsa aktiboa.",
@@ -45,7 +45,7 @@
     "cta": "Nire ikuspegia ezagutu",
     "stat_families": "Babestutako Familiak",
     "stat_years": "Esperientzia Urteak",
-    "stat_companies": "Aseguradoras"
+    "stat_companies": "Egungo lankidetza"
   },
   "services": {
     "badge": "ZERBITZUAK",
@@ -63,9 +63,9 @@
     "details": "Xehetasunak ikusi"
   },
   "insurers": {
-    "badge": "GURE ASEGURADORAS",
-    "title": "Enpresa onenekin lan egiten dugu",
-    "subtitle": "Gure independentziari esker, 15 aseguradora nagusi baino gehiagorekin konparatu eta negoziatu dezakegu zuretzat beti aukera onena aurkitzeko."
+    "badge": "EGUNGO LANKIDETZA",
+    "title": "Gaur egun Mapfrerekin lan egiten dut",
+    "subtitle": "Mapfrek gaur egun dituen aukerei buruz orienta zaitzaket, eta aseguru-etxe gehiagoren eskaintzak eskuratzeko lanean ari naiz. Une bakoitzean benetan dauden aukerak argi azalduko dizkizut."
   },
   "process": {
     "badge": "GURE PROZESUA",
@@ -76,7 +76,7 @@
     "step1_desc": "Zure egungo beharren eta arrisku potentzialen azterketa sakona, inolako konpromisorik gabe.",
     "step2_num": "02",
     "step2_title": "Konparazioa",
-    "step2_desc": "15 enpresa nagusi baino gehiagoren artean bilatzen dugu kalitate-prezio erlazio onena aurkitzeko.",
+    "step2_desc": "Zure kasurako eskuragarri dauden Mapfreren aukerak aztertzen ditut, eta lankidetza berriak gehitu ahala aukera gehiago eskainiko ditut.",
     "step3_num": "03",
     "step3_title": "Kontratua",
     "step3_desc": "Tramite administratibo guztiak kudeatzen ditugu zure denbora minutu bat ere ez galtzeko.",
@@ -90,24 +90,24 @@
     "subtitle": "1.000 familia eta enpresa baino gehiagoren konfiantzak babesten gaitu.",
     "t1_name": "Carlos Martínez",
     "t1_role": "Enpresaburu, Madril",
-    "t1_text": "Yaliri esker, erantzukizun zibileko asegurantza %30 merkeago lortu genuen. Sinistro bat izan genuenean, berak kudeatu zuen dena, nik hatzamarrik mugitu gabe.",
+    "t1_text": "AsesoriaNMri esker, erantzukizun zibileko asegurantza %30 merkeago lortu genuen. Sinistro bat izan genuenean, berak kudeatu zuen dena, nik hatzamarrik mugitu gabe.",
     "t2_name": "Ana Rodríguez",
     "t2_role": "3 seme-alabadun familia, Bartzelona",
-    "t2_text": "Urte asko zeramazkidan uste nuen bezain ondo estaltzen ez zuen osasun-asegurantza ordaintzen. Yalik nire poliza berrikusi zuen eta orain diru gutxiagorekin estaldura hobea dut.",
+    "t2_text": "Urte asko zeramazkidan uste nuen bezain ondo estaltzen ez zuen osasun-asegurantza ordaintzen. AsesoriaNMk nire poliza berrikusi zuen eta orain diru gutxiagorekin estaldura hobea dut.",
     "t3_name": "Javier López",
     "t3_role": "Autonomoa, Valentzia",
-    "t3_text": "Istripua izan nuen eta aseguradoeak dagokidana baino gutxiago ordaindu nahi zidan. Yalik nire kasua borrokatu zuen eta kalte-ordainaren %100 lortu nuen. Bere aholkularitza ez du preziorik."
+    "t3_text": "Istripua izan nuen eta aseguradoeak dagokidana baino gutxiago ordaindu nahi zidan. AsesoriaNMk nire kasua borrokatu zuen eta kalte-ordainaren %100 lortu nuen. Bere aholkularitza ez du preziorik."
   },
   "faq": {
     "title": "Maiz Egiten Diren Galderak",
-    "q1": "Garestiagoa al da Yali bitartez kontratatzea?",
-    "a1": "Ez, kostua berdina edo txikiagoa da gure hitzarmen esklusiboen bidez. Aseguradora konpainiak komisioa ordaintzen digu, eta zuk soilik irabazten duzu zure interesak defendatuko dituen aholkulari aditu bat, kostu gehigarririk gabe.",
+    "q1": "Zer egin dezake AsesoriaNM-k nire alde?",
+    "a1": "Zure beharrak ulertzen, dauden aukerak berrikusten eta aseguruaren bizitza osoan zalantzak argitzen laguntzen dizut. Baldintzak eta kostua hautatutako aseguru-etxearen eta polizaren araberakoak dira.",
     "q2": "Zer gertatzen da sinistro bat badut?",
     "a2": "Zuzenean deitu niezadazu. Ez duzu erdigune inpersonalekin borrokatu beharrik. Nik pertsonalki borrokatzen dut zure kasua aseguradorearen aurreran, dagokizun azken euro guztia jaso dezazun.",
     "q3": "Egungo asegurantzak transferitu al ditzaket?",
     "a3": "Bai, zure asegurantzen kudeaketa edozein momentutan transferi dezakezu, indarrean egon arren. Doako ikuskaritza bat egingo dut baldintza onenak dituzun ikusteko.",
-    "q4": "Zenbat aseguradorekin lan egiten duzu?",
-    "a4": "Espainiako merkatuko 15 aseguradora nagusi baino gehiagorekin lan egiten dut, bezero profil bakoitzarentzat baldintza onenak konparatu eta negoziatzeko.",
+    "q4": "Zein aseguru-etxerekin lan egiten duzu gaur egun?",
+    "a4": "Gaur egun Mapfrerekin lan egiten dut. Beste aseguru-etxe batzuen eskaintzak eskuratzeko eta eskaini ditzakedan aukerak zabaltzeko lanean ari naiz. Benetan eskuragarri dauden aukeren berri gardentasunez emango dizut beti.",
     "q5": "Partikularrak eta enpresak artatzen dituzu?",
     "a5": "Bai. Familien eta partikularen asegurantzak kudeatzen ditut, baita autonomoentzat eta edozein tamainatako enpresentzat ere, kasu bakoitzarentzat egokitutako konponbideekin."
   },
@@ -141,15 +141,15 @@
     "button": "Nire Doako Ikuskaritza Eskatu"
   },
   "footer": {
-    "description": "Aseguru-bitartekari independentea. Garrantzitsuena babesten, gardentasunarekin, profesionaltasunarekin eta arreta pertsonalizatuarekin.",
+    "description": "Aseguruei buruzko aholkularitza aditua, gehien axola zaizuna argitasunez eta arreta pertsonalizatuarekin babesten laguntzeko.",
     "legal_title": "Legala",
     "privacy": "Pribatutasun Politika",
     "legal_notice": "Lege Oharra",
     "cookies": "Cookie Politika",
     "links_title": "Nabigazioa",
     "contact_title": "Kontaktua",
-    "copyright": "© {{year}} Yali Seguros. Eskubide guztiak erreserbatuta.",
-    "authorized": "DGSyFP Baimendutako Bitartekaritza"
+    "copyright": "© {{year}} AsesoriaNM. Eskubide guztiak erreserbatuta.",
+    "authorized": "Aholkularitza hurbila eta pertsonalizatua"
   },
   "portal": {
     "login_title": "Bezero Ataria",

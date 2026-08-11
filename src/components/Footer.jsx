@@ -13,9 +13,9 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center">
-                <span className="text-gold-medium font-serif font-bold text-lg">Y</span>
+                <span className="text-gold-medium font-serif font-bold text-lg">A</span>
               </div>
-              <span className="font-serif font-bold text-xl">Yali Seguros</span>
+              <span className="font-serif font-bold text-xl">AsesoriaNM</span>
             </div>
             <p className="text-white/70 text-sm leading-relaxed max-w-sm">
               {t('footer.description')}

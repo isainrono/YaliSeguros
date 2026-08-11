@@ -45,14 +45,14 @@ export default function Navbar() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center shadow-sm">
-              <span className="text-gold-medium font-serif font-bold text-lg">Y</span>
+              <span className="text-gold-medium font-serif font-bold text-lg">A</span>
             </div>
             <div className="flex flex-col leading-none">
               <span className="font-serif font-bold text-primary text-lg tracking-tight">
-                Yali Seguros
+                AsesoriaNM
               </span>
               <span className="text-[10px] text-text-light font-sans tracking-widest uppercase">
-                Correduría Independiente
+                Asesora de seguros
               </span>
             </div>
           </Link>

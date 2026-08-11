@@ -1,13 +1,13 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import yaliImg from '../assets/yali.png'
+import advisorImg from '../assets/asesora.jpeg'
 
 const values = [
-  { icon: '🤝', title: 'Independencia', desc: 'No trabajo para ninguna aseguradora. Trabajo para ti y solo para ti.' },
+  { icon: '🤝', title: 'Orientación personal', desc: 'Escucho tu situación y te ayudo a entender qué opciones encajan mejor contigo.' },
   { icon: '🔍', title: 'Transparencia', desc: 'Te explico con claridad qué cubre tu seguro y qué no, sin tecnicismos.' },
   { icon: '💪', title: 'Defensa activa', desc: 'Cuando tienes un siniestro, soy yo quien pelea tu caso ante la aseguradora.' },
   { icon: '♾️', title: 'Compromiso de por vida', desc: 'No desaparezco tras la venta. Soy tu asesora para siempre.' },
-  { icon: '📊', title: 'Análisis riguroso', desc: 'Comparo más de 15 aseguradoras para encontrar la mejor opción real.' },
+  { icon: '📊', title: 'Análisis riguroso', desc: 'Reviso cada opción disponible para ayudarte a entender si encaja con tus necesidades.' },
   { icon: '❤️', title: 'Cercanía', desc: 'Trato directo, humano y sin intermediarios. Siempre disponible cuando me necesitas.' },
 ]
 
@@ -16,7 +16,7 @@ const timeline = [
   { year: '2012', event: 'Especialización en seguros de alto patrimonio y empresas.' },
   { year: '2016', event: 'Responsable de cartera con más de 400 clientes gestionados.' },
   { year: '2019', event: 'Formación avanzada en siniestros complejos y mediación de seguros.' },
-  { year: '2024', event: 'Lanzamiento de Yali Seguros como correduría independiente.' },
+  { year: '2024', event: 'Lanzamiento de AsesoriaNM como servicio personal de asesoramiento en seguros.' },
 ]
 
 export default function About() {
@@ -27,7 +27,7 @@ export default function About() {
       {/* Hero */}
       <section className="bg-primary py-20 px-6 relative overflow-hidden">
         <div className="absolute right-0 top-0 h-full w-1/2 opacity-10 pointer-events-none"
-          style={{ backgroundImage: `url(${yaliImg})`, backgroundSize: 'cover', backgroundPosition: 'center top' }}
+          style={{ backgroundImage: `url(${advisorImg})`, backgroundSize: 'cover', backgroundPosition: 'center top' }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent" />
         <div className="relative max-w-4xl mx-auto">
@@ -47,8 +47,8 @@ export default function About() {
             <div className="relative">
               <div className="rounded-2xl overflow-hidden shadow-lg aspect-[3/4] max-w-sm mx-auto lg:mx-0">
                 <img
-                  src={yaliImg}
-                  alt="Yali — Corredora de Seguros Independiente"
+                  src={advisorImg}
+                  alt="AsesoriaNM — asesora de seguros con experiencia"
                   className="w-full h-full object-cover object-top"
                 />
               </div>
@@ -70,10 +70,10 @@ export default function About() {
                   Aprendí cómo se aprueban —y cómo se deniegan— las reclamaciones. Vi de cerca la letra pequeña, las cláusulas de exclusión y las estrategias de negociación que las aseguradoras utilizan. Y decidí usar ese conocimiento para proteger a las personas, no a las corporaciones.
                 </p>
                 <p>
-                  Por eso fundé Yali Seguros: una correduría verdaderamente independiente, donde mi única lealtad es hacia ti. No cobro bonus por vender un producto específico. Comparo, negocio y elijo lo que es objetivamente mejor para tu situación.
+                  Por eso creé AsesoriaNM: un servicio cercano de asesoramiento en seguros. Escucho tus necesidades, traduzco la letra pequeña y te ayudo a comparar las opciones disponibles para que tomes una decisión informada.
                 </p>
                 <p>
-                  Con más de 1.000 familias y empresas protegidas, y más de 15 aseguradoras en mi red de colaboración, puedo ofrecerte algo que ninguna aseguradora puede: libertad, conocimiento y un defensor en tu esquina.
+                  Actualmente trabajo con soluciones de Mapfre y estoy ampliando el acceso a otras compañías. Te explicaré siempre con transparencia qué opciones están disponibles en cada momento y cómo encajan con tus necesidades.
                 </p>
               </div>
               <div className="mt-8">

@@ -28,7 +28,7 @@ export default function LoginMock({ onLogin }) {
 
   const handleDemo = async () => {
     setLoading(true)
-    const result = await fakeApi.login('demo@yaliseguros.com', 'demo1234')
+    const result = await fakeApi.login('demo@asesorianm.com', 'demo1234')
     setLoading(false)
     if (result.success) onLogin(result.user)
   }

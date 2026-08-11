@@ -3,24 +3,24 @@
     "home": "Home",
     "services": "Services",
     "about": "About Me",
-    "insurers": "Insurers",
+    "insurers": "Collaborations",
     "contact": "Contact",
     "portal": "Client Portal"
   },
   "hero": {
-    "badge": "INDEPENDENT INSURANCE BROKER · 10+ YEARS OF EXPERIENCE",
+    "badge": "EXPERIENCED INSURANCE ADVISOR · 10+ YEARS",
     "title": "More than insurance, we are your Human Shield in a market of cold contracts",
     "subtitle": "Expert protection and human claims management for families and SMEs. I translate the fine print into peace of mind.",
     "cta_primary": "Request Free Audit",
     "cta_secondary": "Learn more"
   },
   "trust_bar": {
-    "title": "WE WORK WITH THE BEST"
+    "title": "CURRENTLY AVAILABLE COLLABORATION"
   },
   "stats": {
     "years": "Years of experience",
     "families": "Protected families",
-    "companies": "Partner insurers",
+    "companies": "Current collaboration",
     "satisfaction": "Client satisfaction"
   },
   "problems": {
@@ -36,7 +36,7 @@
   },
   "about": {
     "badge": "ABOUT ME",
-    "title": "Independence that translates into savings",
+    "title": "Experience that brings peace of mind",
     "subtitle": "I don't work for the insurer, I work for you. With over 10 years of experience and more than 1,000 families protected, my goal is for you to pay a fair price for the real coverage you need.",
     "check1": "Personalized audit with no commitment.",
     "check2": "Active defense in complex claims.",
@@ -45,7 +45,7 @@
     "cta": "Learn my approach",
     "stat_families": "Protected Families",
     "stat_years": "Years of Experience",
-    "stat_companies": "Partner Insurers"
+    "stat_companies": "Current Collaboration"
   },
   "services": {
     "badge": "SERVICES",
@@ -63,9 +63,9 @@
     "details": "View details"
   },
   "insurers": {
-    "badge": "OUR INSURERS",
-    "title": "We work with the best companies",
-    "subtitle": "Our independence allows us to compare and negotiate with over 15 leading insurers to always find the best option for you."
+    "badge": "CURRENT COLLABORATION",
+    "title": "I currently work with Mapfre",
+    "subtitle": "I can guide you through the Mapfre solutions currently available and I am working to add access to more insurers. I will always explain clearly which options are available at the time."
   },
   "process": {
     "badge": "OUR PROCESS",
@@ -76,7 +76,7 @@
     "step1_desc": "In-depth analysis of your current needs and potential risks with no commitment.",
     "step2_num": "02",
     "step2_title": "Comparison",
-    "step2_desc": "We search among 15+ leading companies to find the best value for money.",
+    "step2_desc": "I review the Mapfre solutions available for your situation and will add new options as further collaborations become available.",
     "step3_num": "03",
     "step3_title": "Contracting",
     "step3_desc": "We handle all the administrative paperwork so you don't lose a minute of your time.",
@@ -90,24 +90,24 @@
     "subtitle": "The trust of over 1,000 families and businesses backs us up.",
     "t1_name": "Carlos Martínez",
     "t1_role": "Business Owner, Madrid",
-    "t1_text": "Thanks to Yali we got a liability insurance 30% cheaper. And when we had a claim, she handled everything herself without me having to lift a finger.",
+    "t1_text": "Thanks to AsesoriaNM we got a liability insurance 30% cheaper. And when we had a claim, she handled everything herself without me having to lift a finger.",
     "t2_name": "Ana Rodríguez",
     "t2_role": "Family of 5, Barcelona",
-    "t2_text": "I had been paying for health insurance that didn't cover what I thought. Yali reviewed my policy and now I have better coverage for less money. I wish I had done it sooner.",
+    "t2_text": "I had been paying for health insurance that didn't cover what I thought. AsesoriaNM reviewed my policy and now I have better coverage for less money. I wish I had done it sooner.",
     "t3_name": "Javier López",
     "t3_role": "Self-employed, Valencia",
-    "t3_text": "I had an accident and the insurer wanted to pay me much less than I was owed. Yali fought my case and I got 100% of the compensation. Her advice is priceless."
+    "t3_text": "I had an accident and the insurer wanted to pay me much less than I was owed. AsesoriaNM fought my case and I got 100% of the compensation. Her advice is priceless."
   },
   "faq": {
     "title": "Frequently Asked Questions",
-    "q1": "Is it more expensive to contract through Yali?",
-    "a1": "No, the cost is the same or lower thanks to our exclusive agreements. The insurance company pays us through a commission, so you only gain an expert consultant defending your interests at no additional cost.",
+    "q1": "What can AsesoriaNM do for me?",
+    "a1": "I help you understand your needs, review the available options and answer questions before and throughout the life of your policy. Terms and costs depend on the insurer and policy selected.",
     "q2": "What happens if I have a claim?",
     "a2": "You call me directly. You won't have to fight with impersonal call centers. I personally fight your case with the insurer so you receive every euro you're entitled to.",
     "q3": "Can I transfer my current policies?",
     "a3": "Yes, you can transfer the management of your current policies at any time, even if they are active. I'll conduct a free audit to see if you have the best possible conditions.",
-    "q4": "How many insurers do you work with?",
-    "a4": "I work with over 15 leading insurance companies in the Spanish market, which allows me to compare and negotiate the best conditions for each client profile.",
+    "q4": "Which insurers do you currently work with?",
+    "a4": "I currently work with Mapfre. I am working to gain access to other insurers and broaden the alternatives I can offer. I will always be transparent about the options actually available.",
     "q5": "Do you serve both individuals and businesses?",
     "a5": "Yes. I manage insurance for families and individuals, as well as self-employed professionals and businesses of all sizes, with customized solutions for each case."
   },
@@ -141,15 +141,15 @@
     "button": "Request my Free Audit"
   },
   "footer": {
-    "description": "Independent insurance brokerage. Protecting what matters most with transparency, professionalism and personalized attention.",
+    "description": "Experienced insurance advice to help you protect what matters most with clarity and personalized support.",
     "legal_title": "Legal",
     "privacy": "Privacy Policy",
     "legal_notice": "Legal Notice",
     "cookies": "Cookie Policy",
     "links_title": "Navigation",
     "contact_title": "Contact",
-    "copyright": "© {{year}} Yali Seguros. All rights reserved.",
-    "authorized": "Authorized Brokerage DGSyFP"
+    "copyright": "© {{year}} AsesoriaNM. All rights reserved.",
+    "authorized": "Personal, experienced guidance"
   },
   "portal": {
     "login_title": "Client Portal",
