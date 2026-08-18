@@ -11,7 +11,7 @@
     "badge": "ASSESSORA D'ASSEGURANCES · +10 ANYS D'EXPERIÈNCIA",
     "title": "Més que una assegurança, som el teu Escut Humà en un mercat de contractes freds",
     "subtitle": "Protecció experta i gestió humana de sinistres per a famílies i PIMES. Tradueixo la lletra petita en tranquil·litat mental.",
-    "cta_primary": "Sol·licitar Auditoria Gratuïta",
+    "cta_primary": "Consulta'm el teu cas",
     "cta_secondary": "Saber-ne més"
   },
   "trust_bar": {
@@ -38,7 +38,7 @@
     "badge": "SOBRE MI",
     "title": "Experiència que es tradueix en tranquil·litat",
     "subtitle": "No treballo per a l'asseguradora, treballo per a tu. Amb més de 10 anys d'experiència i més de 1.000 famílies protegides, el meu objectiu és que paguis el just per la cobertura real que necessites.",
-    "check1": "Auditoria personalitzada sense compromís.",
+    "check1": "Revisió personalitzada sense compromís.",
     "check2": "Defensa activa en cas de sinistre complex.",
     "check3": "Actualització constant de pòlisses davant els canvis del mercat.",
     "check4": "Atenció directa i personalitzada, sense intermediaris.",
@@ -105,7 +105,7 @@
     "q2": "Què passa si tinc un sinistre?",
     "a2": "Em truques a mi directament. No hauràs de lluitar amb centraletes impersonals. Jo lluito el teu cas personalment davant l'asseguradora perquè rebis fins a l'últim euro que et correspon.",
     "q3": "Puc traslladar les meves assegurances actuals?",
-    "a3": "Sí, pots traslladar la gestió de les teves assegurances en qualsevol moment, fins i tot si estan en vigor. Faré una auditoria gratuïta per veure si tens les millors condicions possibles.",
+    "a3": "Sí, pots traslladar la gestió de les teves assegurances en qualsevol moment, fins i tot si estan en vigor. Revisaré la teva situació per ajudar-te a entendre si les condicions actuals s'adapten a les teves necessitats.",
     "q4": "Amb quines asseguradores treballes actualment?",
     "a4": "Actualment treballo amb Mapfre. Estic avançant per tenir accés a altres companyies i ampliar les alternatives que et puc oferir. Sempre t'informaré amb transparència de les opcions realment disponibles.",
     "q5": "Atens tant particulars com empreses?",
@@ -133,12 +133,14 @@
     "info_phone": "Telèfon",
     "info_email": "Email",
     "info_hours": "Horari d'atenció",
-    "info_hours_val": "Dl–Dv, 9:00–19:00"
+    "info_hours_val": "Dl–Dv, 9:00–19:00",
+    "whatsapp_label": "Consultar per WhatsApp",
+    "whatsapp_message": "Hola, m'agradaria consultar el meu cas sobre assegurances."
   },
   "cta": {
     "title": "La teva tranquil·litat no hauria de ser una aposta",
     "subtitle": "Reserva avui mateix la teva consultoria de riscos gratuïta i descobreix quant pots estalviar millorant la teva protecció.",
-    "button": "Sol·licitar la meva Auditoria Gratuïta"
+    "button": "Consulta'm el teu cas"
   },
   "footer": {
     "description": "Assessorament expert en assegurances per ajudar-te a protegir el que més importa amb claredat i atenció personalitzada.",

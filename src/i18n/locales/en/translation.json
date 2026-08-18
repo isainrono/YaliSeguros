@@ -11,7 +11,7 @@
     "badge": "EXPERIENCED INSURANCE ADVISOR · 10+ YEARS",
     "title": "More than insurance, we are your Human Shield in a market of cold contracts",
     "subtitle": "Expert protection and human claims management for families and SMEs. I translate the fine print into peace of mind.",
-    "cta_primary": "Request Free Audit",
+    "cta_primary": "Tell me about your case",
     "cta_secondary": "Learn more"
   },
   "trust_bar": {
@@ -38,7 +38,7 @@
     "badge": "ABOUT ME",
     "title": "Experience that brings peace of mind",
     "subtitle": "I don't work for the insurer, I work for you. With over 10 years of experience and more than 1,000 families protected, my goal is for you to pay a fair price for the real coverage you need.",
-    "check1": "Personalized audit with no commitment.",
+    "check1": "Personalized review with no commitment.",
     "check2": "Active defense in complex claims.",
     "check3": "Constant policy updates as the market changes.",
     "check4": "Direct and personalized service, no middlemen.",
@@ -105,7 +105,7 @@
     "q2": "What happens if I have a claim?",
     "a2": "You call me directly. You won't have to fight with impersonal call centers. I personally fight your case with the insurer so you receive every euro you're entitled to.",
     "q3": "Can I transfer my current policies?",
-    "a3": "Yes, you can transfer the management of your current policies at any time, even if they are active. I'll conduct a free audit to see if you have the best possible conditions.",
+    "a3": "Yes, you can transfer the management of your current policies at any time, even if they are active. I will review your situation and help you understand whether your current terms fit your needs.",
     "q4": "Which insurers do you currently work with?",
     "a4": "I currently work with Mapfre. I am working to gain access to other insurers and broaden the alternatives I can offer. I will always be transparent about the options actually available.",
     "q5": "Do you serve both individuals and businesses?",
@@ -133,12 +133,14 @@
     "info_phone": "Phone",
     "info_email": "Email",
     "info_hours": "Office hours",
-    "info_hours_val": "Mon–Fri, 9:00–19:00"
+    "info_hours_val": "Mon–Fri, 9:00–19:00",
+    "whatsapp_label": "Ask via WhatsApp",
+    "whatsapp_message": "Hello, I would like to ask about my insurance case."
   },
   "cta": {
     "title": "Your peace of mind shouldn't be a gamble",
     "subtitle": "Book your free risk consultancy today and discover how much you can save by improving your protection.",
-    "button": "Request my Free Audit"
+    "button": "Tell me about your case"
   },
   "footer": {
     "description": "Experienced insurance advice to help you protect what matters most with clarity and personalized support.",

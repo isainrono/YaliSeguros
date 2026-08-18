@@ -11,7 +11,7 @@
     "badge": "ASEGURU-AHOLKULARIA · +10 URTEKO ESPERIENTZIA",
     "title": "Asegurua baino gehiago, zure Giza Ezkutua gara kontratu hotz baten merkatuan",
     "subtitle": "Babes aditua eta sinistroetarako kudeaketa humanoa familientzat eta ETEentzat. Letra txikia bake mentalean itzultzen dut.",
-    "cta_primary": "Doako Ikuskaritza Eskatu",
+    "cta_primary": "Kontsultatu zure kasua",
     "cta_secondary": "Gehiago jakin"
   },
   "trust_bar": {
@@ -38,7 +38,7 @@
     "badge": "NIRI BURUZ",
     "title": "Lasaitasuna ematen duen esperientzia",
     "subtitle": "Ez dut aseguradoarentzat lan egiten, zuretzat egiten dut. 10 urte baino gehiagoko esperientziarekin eta 1.000 familia baino gehiago babestuta, nire helburua da behar duzun benetako estalduragatik prezio egokia ordaintzea.",
-    "check1": "Konpromiso gabe pertsonalizatutako ikuskaritza.",
+    "check1": "Konpromisorik gabeko berrikuspen pertsonalizatua.",
     "check2": "Sinistro konplexuetan defentsa aktiboa.",
     "check3": "Polizen etengabeko eguneratzea merkatu aldaketen aurrean.",
     "check4": "Arreta zuzena eta pertsonalizatua, bitartekorik gabe.",
@@ -105,7 +105,7 @@
     "q2": "Zer gertatzen da sinistro bat badut?",
     "a2": "Zuzenean deitu niezadazu. Ez duzu erdigune inpersonalekin borrokatu beharrik. Nik pertsonalki borrokatzen dut zure kasua aseguradorearen aurreran, dagokizun azken euro guztia jaso dezazun.",
     "q3": "Egungo asegurantzak transferitu al ditzaket?",
-    "a3": "Bai, zure asegurantzen kudeaketa edozein momentutan transferi dezakezu, indarrean egon arren. Doako ikuskaritza bat egingo dut baldintza onenak dituzun ikusteko.",
+    "a3": "Bai, zure aseguruen kudeaketa edozein unetan alda dezakezu, indarrean egon arren. Zure egoera berrikusiko dut, egungo baldintzak zure beharretara egokitzen diren ulertzen laguntzeko.",
     "q4": "Zein aseguru-etxerekin lan egiten duzu gaur egun?",
     "a4": "Gaur egun Mapfrerekin lan egiten dut. Beste aseguru-etxe batzuen eskaintzak eskuratzeko eta eskaini ditzakedan aukerak zabaltzeko lanean ari naiz. Benetan eskuragarri dauden aukeren berri gardentasunez emango dizut beti.",
     "q5": "Partikularrak eta enpresak artatzen dituzu?",
@@ -133,12 +133,14 @@
     "info_phone": "Telefonoa",
     "info_email": "Email",
     "info_hours": "Arreta ordutegia",
-    "info_hours_val": "Al–Or, 9:00–19:00"
+    "info_hours_val": "Al–Or, 9:00–19:00",
+    "whatsapp_label": "WhatsApp bidez kontsultatu",
+    "whatsapp_message": "Kaixo, nire aseguru-kasua kontsultatu nahi nuke."
   },
   "cta": {
     "title": "Zure lasaitasuna ez litzateke apustu bat izan behar",
     "subtitle": "Erreserbatu gaur bertan doako arrisku-aholkularitza eta aurkitu zenbat aurrez dezakezun zure babesa hobetuz.",
-    "button": "Nire Doako Ikuskaritza Eskatu"
+    "button": "Kontsultatu zure kasua"
   },
   "footer": {
     "description": "Aseguruei buruzko aholkularitza aditua, gehien axola zaizuna argitasunez eta arreta pertsonalizatuarekin babesten laguntzeko.",

@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import logo from '../assets/logo.png'
 
 export default function Footer() {
   const { t } = useTranslation()
   const year = new Date().getFullYear()
+  const whatsappHref = `https://wa.me/34665238071?text=${encodeURIComponent(t('contact.whatsapp_message'))}`
 
   return (
     <footer className="bg-primary text-white">
@@ -12,8 +14,8 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center">
-                <span className="text-gold-medium font-serif font-bold text-lg">A</span>
+              <div className="w-12 h-12 bg-white rounded-lg p-1.5 flex items-center justify-center">
+                <img src={logo} alt="Logo de AsesoriaNM" className="w-full h-full object-contain" />
               </div>
               <span className="font-serif font-bold text-xl">AsesoriaNM</span>
             </div>
@@ -31,8 +33,10 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="#"
-                aria-label="WhatsApp"
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('contact.whatsapp_label')}
                 className="w-9 h-9 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors"
               >
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">

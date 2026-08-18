@@ -2,8 +2,8 @@ import { useTranslation } from 'react-i18next'
 import ContactForm from '../components/ContactForm'
 
 const contactInfo = [
-  { icon: '📞', key: 'info_phone', val: '+34 900 000 000' },
-  { icon: '✉️', key: 'info_email', val: 'hola@asesorianm.com' },
+  { icon: '📞', key: 'info_phone', val: '+34665238071' },
+  { icon: '✉️', key: 'info_email', val: 'info@asesorianm.com' },
   { icon: '🕐', key: 'info_hours', val_key: 'info_hours_val' },
   { icon: '📍', key: null, label: 'Ubicación', val: 'España (atención nacional)' },
 ]

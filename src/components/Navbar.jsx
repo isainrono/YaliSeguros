@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import LanguageSwitcher from './LanguageSwitcher'
+import logo from '../assets/logo.png'
 
 const navLinks = [
   { key: 'home', to: '/' },
@@ -44,9 +45,11 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center shadow-sm">
-              <span className="text-gold-medium font-serif font-bold text-lg">A</span>
-            </div>
+            <img
+              src={logo}
+              alt="Logo de AsesoriaNM"
+              className="w-11 h-11 object-contain flex-shrink-0"
+            />
             <div className="flex flex-col leading-none">
               <span className="font-serif font-bold text-primary text-lg tracking-tight">
                 AsesoriaNM

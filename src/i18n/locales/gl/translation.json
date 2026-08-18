@@ -11,7 +11,7 @@
     "badge": "ASESORA DE SEGUROS · +10 ANOS DE EXPERIENCIA",
     "title": "Máis que un seguro, somos o teu Escudo Humano nun mercado de contratos fríos",
     "subtitle": "Protección experta e xestión humana de sinistros para familias e PEMEs. Traduzo a letra pequena en tranquilidade mental.",
-    "cta_primary": "Solicitar Auditoría Gratuíta",
+    "cta_primary": "Consúltame o teu caso",
     "cta_secondary": "Saber máis"
   },
   "trust_bar": {
@@ -38,7 +38,7 @@
     "badge": "SOBRE MIN",
     "title": "Experiencia que se traduce en tranquilidade",
     "subtitle": "Non traballo para a aseguradora, traballo para ti. Con máis de 10 anos de experiencia e máis de 1.000 familias protexidas, o meu obxectivo é que pagues o xusto pola cobertura real que necesitas.",
-    "check1": "Auditoría personalizada sen compromiso.",
+    "check1": "Revisión personalizada sen compromiso.",
     "check2": "Defensa activa en caso de sinistro complexo.",
     "check3": "Actualización constante de pólizas ante cambios do mercado.",
     "check4": "Atención directa e personalizada, sen intermediarios.",
@@ -105,7 +105,7 @@
     "q2": "Que pasa se teño un sinistro?",
     "a2": "Chámame a min directamente. Non terás que pelexar con centralitas impersonais. Eu pelexa o teu caso persoalmente ante a aseguradora para que recibas ata o último euro que che corresponde.",
     "q3": "Podo trasladar os meus seguros actuais?",
-    "a3": "Si, podes trasladar a xestión dos teus seguros en calquera momento, mesmo se están en vigor. Realizarei unha auditoría gratuíta para ver se tes as mellores condicións posibles.",
+    "a3": "Si, podes trasladar a xestión dos teus seguros en calquera momento, mesmo se están en vigor. Revisarei a túa situación para axudarche a entender se as condicións actuais encaixan coas túas necesidades.",
     "q4": "Con que aseguradoras traballas actualmente?",
     "a4": "Actualmente traballo con Mapfre. Estou avanzando para ter acceso a outras compañías e ampliar as alternativas que podo ofrecerche. Informareite sempre con transparencia das opcións realmente dispoñibles.",
     "q5": "Atende tanto a particulares como a empresas?",
@@ -133,12 +133,14 @@
     "info_phone": "Teléfono",
     "info_email": "Email",
     "info_hours": "Horario de atención",
-    "info_hours_val": "Lun–Ven, 9:00–19:00"
+    "info_hours_val": "Lun–Ven, 9:00–19:00",
+    "whatsapp_label": "Consultar por WhatsApp",
+    "whatsapp_message": "Ola, gustaríame consultar o meu caso sobre seguros."
   },
   "cta": {
     "title": "A túa tranquilidade non debería ser unha aposta",
     "subtitle": "Reserva hoxe mesmo a túa consultoría de riscos gratuíta e descobre canto podes aforrar mellorando a túa protección.",
-    "button": "Solicitar a miña Auditoría Gratuíta"
+    "button": "Consúltame o teu caso"
   },
   "footer": {
     "description": "Asesoramento experto en seguros para axudarche a protexer o que máis importa con claridade e atención personalizada.",

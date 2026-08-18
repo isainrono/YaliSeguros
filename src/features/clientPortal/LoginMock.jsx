@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { fakeApi } from '../../services/fakeApi'
+import logo from '../../assets/logo.png'
 
 export default function LoginMock({ onLogin }) {
   const { t } = useTranslation()
@@ -26,30 +27,33 @@ export default function LoginMock({ onLogin }) {
     }
   }
 
+  /* Acceso de demostración desactivado temporalmente.
   const handleDemo = async () => {
     setLoading(true)
     const result = await fakeApi.login('demo@asesorianm.com', 'demo1234')
     setLoading(false)
     if (result.success) onLogin(result.user)
   }
+  */
 
   return (
     <div className="min-h-screen bg-surface flex items-center justify-center px-6 py-12">
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-10">
-          <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-card">
-            <span className="text-gold-medium font-serif font-bold text-3xl">Y</span>
+          <div className="w-20 h-20 bg-white rounded-2xl p-2.5 flex items-center justify-center mx-auto mb-4 shadow-card border border-slate-100">
+            <img src={logo} alt="Logo de AsesoriaNM" className="w-full h-full object-contain" />
           </div>
           <h1 className="font-serif text-2xl text-primary font-semibold">{t('portal.login_title')}</h1>
           <p className="text-text-muted text-sm mt-2">{t('portal.login_subtitle')}</p>
         </div>
 
-        {/* Demo banner */}
+        {/* Aviso de demostración desactivado temporalmente.
         <div className="bg-gold-pale border border-gold/30 rounded-xl px-5 py-3 mb-6 flex items-center gap-3">
           <span className="text-xl">🔔</span>
           <p className="text-gold-light text-xs font-medium">{t('portal.demo_note')}</p>
         </div>
+        */}
 
         {/* Form */}
         <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-card border border-slate-100 p-8 space-y-5">
@@ -111,7 +115,7 @@ export default function LoginMock({ onLogin }) {
           </button>
         </form>
 
-        {/* Demo access */}
+        {/* Acceso con cuenta demo desactivado temporalmente.
         <div className="mt-4">
           <button
             onClick={handleDemo}
@@ -122,6 +126,7 @@ export default function LoginMock({ onLogin }) {
             {t('portal.demo_access')}
           </button>
         </div>
+        */}
       </div>
     </div>
   )

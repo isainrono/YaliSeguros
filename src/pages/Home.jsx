@@ -4,8 +4,9 @@ import { Link } from 'react-router-dom'
 import Hero from '../components/Hero'
 import ServiceCard from '../components/ServiceCard'
 import ContactForm from '../components/ContactForm'
+import mapfreLogo from '../assets/mapfre-logo.svg'
 
-const insurers = ['MAPFRE']
+const insurers = [{ name: 'Mapfre', logo: mapfreLogo }]
 
 const problemCards = [
   {
@@ -82,10 +83,13 @@ export default function Home() {
             {t('trust_bar.title')}
           </p>
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-14">
-            {insurers.map((name) => (
-              <span key={name} className="font-black text-xl text-slate-300 tracking-tighter hover:text-slate-400 transition-colors">
-                {name}
-              </span>
+            {insurers.map((insurer) => (
+              <img
+                key={insurer.name}
+                src={insurer.logo}
+                alt={`Logo de ${insurer.name}`}
+                className="h-8 sm:h-9 w-auto max-w-[180px] object-contain opacity-75 hover:opacity-100 transition-opacity"
+              />
             ))}
           </div>
         </div>
@@ -214,14 +218,16 @@ export default function Home() {
             <p className="section-subtitle mx-auto">{t('insurers.subtitle')}</p>
           </div>
           <div className="flex justify-center">
-            {insurers.map((name) => (
+            {insurers.map((insurer) => (
               <div
-                key={name}
-                className="w-full max-w-sm bg-surface rounded-xl p-8 text-center border border-slate-100 hover:border-primary/20 hover:shadow-card transition-all group"
+                key={insurer.name}
+                className="w-full max-w-md min-h-40 bg-surface rounded-xl px-8 py-10 flex items-center justify-center border border-slate-100 hover:border-[#ff002d]/30 hover:shadow-card transition-all group"
               >
-                <span className="font-black text-lg text-slate-400 group-hover:text-primary-light transition-colors">
-                  {name}
-                </span>
+                <img
+                  src={insurer.logo}
+                  alt={`Logo oficial de ${insurer.name}`}
+                  className="w-full max-w-[280px] h-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+                />
               </div>
             ))}
           </div>
@@ -301,8 +307,8 @@ export default function Home() {
               <p className="text-text-muted text-lg mb-10">{t('contact.subtitle')}</p>
               <div className="space-y-5">
                 {[
-                  { icon: '📞', key: 'info_phone', val: '+34 900 000 000' },
-                  { icon: '✉️', key: 'info_email', val: 'hola@asesorianm.com' },
+                  { icon: '📞', key: 'info_phone', val: '+34665238071' },
+                  { icon: '✉️', key: 'info_email', val: 'info@asesorianm.com' },
                   { icon: '🕐', key: 'info_hours', val: t('contact.info_hours_val') },
                 ].map((item) => (
                   <div key={item.key} className="flex items-center gap-4">
